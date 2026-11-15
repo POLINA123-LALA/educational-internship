@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f9;
+    color: #1a2a3a;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Шапка --- */
+.header {
+    background-color: #ffffff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e1e8ed;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+}
+
+/* Обертка для логотипа и бургера */
+.header-left { 
+    display: flex; 
+    align-items: center; 
+    gap: 15px; 
+}
+
+.logo { height: 35px; }
+.badge { background-color: #fcee5c; color: #1a2a3a; padding: 4px 12px; border-radius: 15px; font-size: 11px; font-weight: 800; letter-spacing: 0.5px; }
+
+.header-right { display: flex; align-items: center; gap: 20px; }
+.user-name { font-size: 14px; font-weight: 500; color: #4a5b6d; }
+.user-avatar { width: 40px; height: 40px; background-color: #3bbcb0; color: #fff; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: bold; }
+.logout-btn { text-decoration: none; color: #8c9ba5; font-size: 14px; transition: color 0.2s; }
+.logout-btn:hover { color: #d9534f; }
+
+/* --- Бургер-меню --- */
+.menu-toggle { display: none; }
+
+.burger-btn { 
+    display: none; /* Скрыт на компьютере */
+    font-size: 26px; 
+    cursor: pointer; 
+    color: #1a2a3a; 
+    user-select: none;
+    margin-left: 10px;
+}
+
+/* --- Макет --- */
+.dashboard-wrapper { display: flex; flex: 1; }
+
+/* --- Меню --- */
+.sidebar { width: 260px; background-color: #ffffff; border-right: 1px solid #e1e8ed; padding: 30px 0; display: flex; flex-direction: column; justify-content: space-between; }
+.side-nav { display: flex; flex-direction: column; }
+.side-nav a { text-decoration: none; color: #4a5b6d; padding: 16px 30px; font-size: 15px; transition: all 0.2s; border-left: 4px solid transparent; }
+.side-nav a:hover { background-color: #f0f8f8; color: #3bbcb0; }
+.side-nav a.active { background-color: #f0f8f8; color: #3bbcb0; border-left: 4px solid #3bbcb0; font-weight: 600; }
+
+/* --- Блок менеджера --- */
+.manager-box { margin: 20px; padding: 20px; background-color: #f4f7f9; border-radius: 16px; text-align: center; }
+.manager-box p { font-size: 12px; color: #8c9ba5; margin-bottom: 5px; }
+.manager-box strong { display: block; font-size: 16px; color: #1a2a3a; margin-bottom: 15px; }
+.btn-chat { display: block; text-decoration: none; color: #fff; background-color: #3bbcb0; padding: 12px 15px; border-radius: 8px; font-size: 14px; font-weight: 500; transition: background 0.2s; text-align: center; }
+.btn-chat:hover { background-color: #2ea398; }
+
+/* --- Контент --- */
+.main-content { flex: 1; padding: 40px; max-width: 1200px; }
+
+/* --- Стили для Главной страницы --- */
+.top-row { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 40px; }
+.balance-card { background: linear-gradient(135deg, #3bbcb0 0%, #1d7c87 100%); color: #fff; padding: 40px; border-radius: 24px; box-shadow: 0 15px 30px rgba(59, 188, 176, 0.2); }
+.card-label { font-size: 13px; color: #e0f2f1; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600; }
+.balance { font-size: 42px; margin: 15px 0 35px 0; font-weight: 700; }
+.card-actions { display: flex; gap: 15px; }
+.btn-action { padding: 14px 28px; border-radius: 12px; border: none; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+.btn-action.primary { background-color: #fcee5c; color: #1a2a3a; }
+.btn-action.primary:hover { background-color: #f5e04a; }
+.btn-action.secondary { background-color: rgba(255, 255, 255, 0.15); color: #fff; }
+.btn-action.secondary:hover { background-color: rgba(255, 255, 255, 0.25); }
+
+.quick-actions { background-color: #ffffff; padding: 30px; border-radius: 24px; box-shadow: 0 10px 25px rgba(26, 42, 58, 0.03); }
+.quick-actions h3 { margin-bottom: 20px; color: #1a2a3a; font-size: 18px; font-weight: 600; }
+.action-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.action-item { background-color: #f4f7f9; padding: 25px 20px; border-radius: 16px; text-align: center; cursor: pointer; transition: all 0.2s; border: 1px solid transparent; }
+.action-item:hover { background-color: #ffffff; border-color: #3bbcb0; box-shadow: 0 5px 15px rgba(59, 188, 176, 0.1); transform: translateY(-2px); }
+.action-item span { font-size: 28px; display: block; margin-bottom: 10px; }
+.action-item p { font-size: 14px; font-weight: 600; color: #1a2a3a; }
+
+.recent-transactions { background-color: #ffffff; padding: 30px; border-radius: 24px; box-shadow: 0 10px 25px rgba(26, 42, 58, 0.03); }
+.recent-transactions h3 { margin-bottom: 25px; color: #1a2a3a; font-size: 18px; font-weight: 600; }
+.transaction-list { display: flex; flex-direction: column; gap: 20px; }
+.transaction-item { display: flex; align-items: center; padding-bottom: 20px; border-bottom: 1px solid #e1e8ed; }
+.transaction-item:last-child { border-bottom: none; padding-bottom: 0; }
+.trans-icon { width: 50px; height: 50px; background-color: #f4f7f9; border-radius: 16px; display: flex; justify-content: center; align-items: center; font-size: 22px; margin-right: 20px; }
+.trans-icon.income { background-color: #e6f7f5; }
+.trans-info { flex: 1; }
+.trans-info strong { display: block; font-size: 16px; color: #1a2a3a; margin-bottom: 4px; }
+.trans-info span { font-size: 13px; color: #8c9ba5; }
+.trans-amount { font-weight: 700; font-size: 17px; color: #1a2a3a; }
+.trans-amount.income { color: #3bbcb0; }
+
+/* --- Стили для страницы Карт --- */
+.cards-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.bank-card { padding: 30px; border-radius: 20px; color: #fff; position: relative; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+.bank-card.premium { background: linear-gradient(135deg, #2a9d8f 0%, #1d7c87 100%); }
+.bank-card.debit { background: linear-gradient(135deg, #83c5be 0%, #4a9b92 100%); }
+.bank-card.savings { background: linear-gradient(135deg, #a8dadc 0%, #67b0b6 100%); color: #1a2a3a; }
+.bank-card .card-label { font-size: 11px; opacity: 0.8; text-transform: uppercase; }
+.bank-card .card-number { font-size: 24px; font-weight: 600; margin: 20px 0 30px 0; letter-spacing: 2px; }
+.card-footer { display: flex; justify-content: space-between; font-size: 14px; font-weight: 500; margin-bottom: 25px; }
+.card-actions-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.card-actions-row .btn-action { padding: 10px 20px; font-size: 13px; border-radius: 8px; }
+.btn-action.white { background-color: #ffffff; color: #1a2a3a; }
+.btn-action.white:hover { background-color: #f4f7f9; }
+
+.new-card-block { background-color: #ffffff; padding: 30px; border-radius: 20px; text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 2px dashed #cbd5e1; }
+.new-card-block h3 { color: #1a2a3a; margin-bottom: 20px; font-size: 18px; }
+.btn-action.activate-btn { background-color: #83c5be; color: #fff; }
+.btn-action.activate-btn:hover { background-color: #6ab3ab; }
+
+/* --- Стили для страницы Чата --- */
+.chat-container { background-color: #ffffff; border-radius: 20px; box-shadow: 0 10px 25px rgba(26, 42, 58, 0.05); width: 100%; max-width: 1000px; margin: 0 auto; overflow: hidden; display: flex; flex-direction: column; height: 600px; }
+.chat-header { background-color: #fff; padding: 20px; text-align: center; font-weight: 600; border-bottom: 1px solid #e1e8ed; box-shadow: 0 2px 10px rgba(0,0,0,0.02); }
+.chat-body { flex: 1; padding: 30px 40px; background-color: #f8fafc; display: flex; flex-direction: column; gap: 20px; justify-content: center; }
+.chat-message { display: flex; align-items: flex-end; gap: 15px; }
+.chat-avatar { width: 45px; height: 45px; background-color: #3bbcb0; color: #fff; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: bold; font-size: 18px; }
+.message-bubble { background-color: #ffffff; padding: 15px 20px; border-radius: 20px 20px 20px 4px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); font-size: 15px; color: #1a2a3a; }
+.chat-options { display: flex; flex-direction: column; gap: 10px; margin-left: 60px; max-width: 400px; }
+.chat-options button { background-color: #ffffff; border: 1px solid #e1e8ed; padding: 15px; border-radius: 12px; font-size: 14px; font-weight: 500; cursor: pointer; text-align: center; transition: all 0.2s; color: #1a2a3a; box-shadow: 0 2px 5px rgba(0,0,0,0.02); }
+.chat-options button:hover { border-color: #3bbcb0; color: #3bbcb0; }
+
+/* --- АДАПТИВНОСТЬ --- */
+@media (max-width: 992px) {
+    .header { flex-direction: column; gap: 15px; padding: 15px; text-align: center; }
+    
+    /* Показываем бургер рядом с логотипом */
+    .burger-btn { display: block; }
+
+    .dashboard-wrapper { flex-direction: column; }
+
+    /* Меню скрыто по умолчанию */
+    .sidebar { 
+        display: none; 
+        width: 100%; 
+        border-right: none; 
+        border-bottom: 1px solid #e1e8ed; 
+        padding: 0; 
+    }
+
+    /* Открываем меню при клике на чекбокс */
+    .menu-toggle:checked ~ .dashboard-wrapper .sidebar {
+        display: flex;
+    }
+
+    .side-nav { flex-direction: column; overflow-x: hidden; }
+    .side-nav a { padding: 15px 20px; border-left: none; border-bottom: 1px solid #f0f0f0; }
+    .side-nav a.active { border-left: 4px solid #3bbcb0; border-bottom: 1px solid #f0f0f0; }
+    
+    .manager-box { margin: 20px; }
+    .main-content { padding: 20px; }
+    .top-row { grid-template-columns: 1fr; }
+    .cards-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 576px) {
+    .balance { font-size: 32px; }
+    .card-actions { flex-direction: column; }
+    .card-actions-row { flex-direction: column; }
+    .card-actions-row .btn-action { width: 100%; }
+    .action-grid { grid-template-columns: 1fr; }
+    .chat-options { margin-left: 0; max-width: 100%; }
+    .chat-body { padding: 15px; }
+}
