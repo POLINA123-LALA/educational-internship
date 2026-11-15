@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Премиум Личный Кабинет</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+   <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Скрытый чекбокс для управления бургер-меню -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+    <header class="header">
+        <div class="header-left">
+            <img src="../img/logo.png.png" alt="Банк Левобережный" class="logo">
+            <span class="badge">ПРЕМИУМ</span>
+            <!-- Кнопка бургера (видна только на мобильных) -->
+            <label for="menu-toggle" class="burger-btn">☰</label>
+        </div>
+        <div class="header-right">
+            <span class="user-name">Здравствуйте, Полина!</span>
+            <div class="user-avatar">П</div>
+            <a href="#" class="logout-btn">Выйти</a>
+        </div>
+    </header>
+
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <nav class="side-nav">
+                <a href="index.html" class="active">Главная</a>
+                <a href="#">Мои счета</a>
+                <a href="cards.html">Карты</a>
+                <a href="#">Вклады</a>
+                <a href="#">Инвестиции</a>
+                <a href="#">Переводы и платежи</a>
+                <a href="#">Премиум-сервис</a>
+            </nav>
+            <div class="manager-box">
+                <p>Ваш персональный менеджер</p>
+                <strong>Дарья</strong>
+                <a href="chat.html" class="btn-chat">Написать сообщение</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="top-row">
+                <div class="balance-card">
+                    <span class="card-label">Премиальный счет</span>
+                    <h1 class="balance">1 250 000.00 ₽</h1>
+                    <div class="card-actions">
+                        <button class="btn-action primary">Перевести</button>
+                        <button class="btn-action secondary">Пополнить</button>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+                    <h3>Быстрые действия</h3>
+                    <div class="action-grid">
+                        <div class="action-item"><p>Оплатить</p></div>
+                        <div class="action-item"><p>Мобильная связь</p></div>
+                        <div class="action-item"><p>Инвестиции</p></div>
+                        <div class="action-item"><p>Выписка</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recent-transactions">
+                <h3>Последние операции</h3>
+                <div class="transaction-list">
+                    <div class="transaction-item">
+                        <div class="trans-info"><strong>Магнит Косметик</strong><span>Сегодня, 14:23</span></div>
+                        <div class="trans-amount">- 1 450 ₽</div>
+                    </div>
+                    <div class="transaction-item">
+                        <div class="trans-info"><strong>Заработная плата</strong><span>Вчера, 10:00</span></div>
+                        <div class="trans-amount income">+ 85 000 ₽</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
