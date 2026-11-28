@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Премиум Личный Кабинет</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+   <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+    <header class="header">
+        <div class="header-left">
+            <!-- Проверь, где лежит логотип. Если в этой же папке, путь просто logo.png -->
+            <img src="logo.png" alt="Банк Левобережный" class="logo">
+            <span class="badge">ПРЕМИУМ</span>
+            <label for="menu-toggle" class="burger-btn">☰</label>
+        </div>
+        <div class="header-right">
+            <span class="user-name">Здравствуйте, Полина!</span>
+            <div class="user-avatar">П</div>
+            <a href="#" class="logout-btn">Выйти</a>
+        </div>
+    </header>
+
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <nav class="side-nav">
+                <!-- Если файлы в одной папке, ссылки просто index.html, cards.html -->
+                <a href="index.html">Главная</a>
+                <a href="#">Мои счета</a>
+                <a href="cards.html">Карты</a>
+                <a href="#">Вклады</a>
+                <a href="investments.html" class="active">Инвестиции</a>
+                <a href="#">Переводы и платежи</a>
+                <a href="#">Премиум-сервис</a>
+            </nav>
+            <div class="manager-box">
+                <p>Ваш персональный менеджер</p>
+                <strong>Дарья</strong>
+                <a href="chat.html" class="btn-chat">Написать сообщение</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="top-row">
+                <!-- Карточка портфеля -->
+                <div class="balance-card">
+                    <span class="card-label">Стоимость портфеля</span>
+                    <h1 class="balance">850 400.50 ₽</h1>
+                    <div class="card-actions">
+                        <button class="btn-action primary">Пополнить</button>
+                        <button class="btn-action secondary">Вывести</button>
+                    </div>
+                </div>
+
+                <!-- Блок со статистикой -->
+                <div class="quick-actions">
+                    <h3>Доходность</h3>
+                    <div class="action-grid">
+                        <div class="action-item">
+                            <span style="font-size: 20px; margin-bottom: 5px;">📈</span>
+                            <p>+15.2%</p>
+                            <span style="font-size: 12px; color: #8c9ba5;">За год</span>
+                        </div>
+                        <div class="action-item">
+                            <span style="font-size: 20px; margin-bottom: 5px;">💰</span>
+                            <p>+12 450 ₽</p>
+                            <span style="font-size: 12px; color: #8c9ba5;">За месяц</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Список активов -->
+            <div class="recent-transactions">
+                <h3>Мои активы</h3>
+                <div class="transaction-list">
+                    <div class="transaction-item">
+                        <div class="trans-icon" style="background-color: #e6f7f5; color: #3bbcb0;">📈</div>
+                        <div class="trans-info">
+                            <strong>Акции СберБанк (SBER)</strong>
+                            <span>150 шт. • Цена: 280 ₽</span>
+                        </div>
+                        <div class="trans-amount income">+ 4 200 ₽</div>
+                    </div>
+                    <div class="transaction-item">
+                        <div class="trans-icon" style="background-color: #e6f7f5; color: #3bbcb0;">📈</div>
+                        <div class="trans-info">
+                            <strong>Акции Газпром (GAZP)</strong>
+                            <span>50 шт. • Цена: 165 ₽</span>
+                        </div>
+                        <div class="trans-amount income">+ 1 150 ₽</div>
+                    </div>
+                    <div class="transaction-item">
+                        <div class="trans-icon" style="background-color: #f4f7f9; color: #1a2a3a;">💵</div>
+                        <div class="trans-info">
+                            <strong>Облигации ОФЗ 26238</strong>
+                            <span>100 шт. • Цена: 950 ₽</span>
+                        </div>
+                        <div class="trans-amount">- 500 ₽</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
