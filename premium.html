@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Премиум Личный Кабинет</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+   <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+    <header class="header">
+        <div class="header-left">
+            <img src="../img/logo.png.png" alt="Банк Левобережный" class="logo">
+            <span class="badge">ПРЕМИУМ</span>
+            <label for="menu-toggle" class="burger-btn">☰</label>
+        </div>
+        <div class="header-right">
+            <span class="user-name">Здравствуйте, Полина!</span>
+            <div class="user-avatar">П</div>
+            <a href="#" class="logout-btn">Выйти</a>
+        </div>
+    </header>
+
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <nav class="side-nav">
+                <a href="index.html">Главная</a>
+                <a href="#">Мои счета</a>
+                <a href="cards.html">Карты</a>
+                <a href="#">Вклады</a>
+                <a href="investments.html">Инвестиции</a>
+                <a href="#">Переводы и платежи</a>
+                <a href="premium.html" class="active">Премиум-сервис</a>
+            </nav>
+            <div class="manager-box">
+                <p>Ваш персональный менеджер</p>
+                <strong>Дарья</strong>
+                <a href="chat.html" class="btn-chat">Написать сообщение</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <!-- Блок статуса -->
+            <div class="top-row" style="margin-bottom: 30px;">
+                <div class="balance-card" style="background: linear-gradient(135deg, #1a2a3a 0%, #2c4257 100%);">
+                    <span class="card-label">Ваш статус</span>
+                    <h1 class="balance" style="font-size: 32px; margin-bottom: 10px;">Premium Active</h1>
+                    <p style="color: #a0b2c1; font-size: 14px; margin-bottom: 20px;">Действует до 31 декабря 2026 года</p>
+                    <div class="card-actions">
+                        <button class="btn-action primary">Продлить</button>
+                        <button class="btn-action secondary">Настройки</button>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+                    <h3>Условия продления</h3>
+                    <p style="font-size: 14px; color: #4a5b6d; margin-bottom: 15px; line-height: 1.5;">
+                        Для бесплатного продления статуса на следующий год необходимо совершить покупки по картам банка на сумму от <b>1 000 000 ₽</b>.
+                    </p>
+                    <div style="background: #f4f7f9; padding: 15px; border-radius: 12px; text-align: center;">
+                        <span style="font-size: 24px; font-weight: 700; color: #3bbcb0;">650 000 ₽</span>
+                        <p style="font-size: 12px; color: #8c9ba5; margin-top: 5px;">Уже потрачено</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Блок привилегий -->
+            <div class="section-title" style="margin-bottom: 20px;">
+                <h2>Ваши привилегии</h2>
+            </div>
+            
+            <!-- ИЗМЕНЕНО: Используем новый класс premium-privileges для колонки -->
+            <div class="premium-privileges">
+                
+                <!-- Привилегия 1: Кэшбэк -->
+                <div class="quick-actions">
+                    <div style="font-size: 32px; margin-bottom: 15px;">💸</div>
+                    <h3 style="margin-bottom: 10px;">Повышенный кэшбэк</h3>
+                    <p style="font-size: 13px; color: #4a5b6d; margin-bottom: 15px;">До 10% в любимых категориях.</p>
+                    <a href="#" style="color: #3bbcb0; font-weight: 600; text-decoration: none; font-size: 14px;">Выбрать категории →</a>
+                </div>
+
+                <!-- Привилегия 2: Ставки -->
+                <div class="quick-actions">
+                    <div style="font-size: 32px; margin-bottom: 15px;">📈</div>
+                    <h3 style="margin-bottom: 10px;">Ставки по вкладам</h3>
+                    <p style="font-size: 13px; color: #4a5b6d; margin-bottom: 15px;">Повышенная ставка до +1.5% к базовой.</p>
+                    <a href="#" style="color: #3bbcb0; font-weight: 600; text-decoration: none; font-size: 14px;">Открыть вклад →</a>
+                </div>
+
+                <!-- Привилегия 3: Поддержка -->
+                <div class="quick-actions">
+                    <div style="font-size: 32px; margin-bottom: 15px;">🤝</div>
+                    <h3 style="margin-bottom: 10px;">Семейный доступ</h3>
+                    <p style="font-size: 13px; color: #4a5b6d; margin-bottom: 15px;">Поделитесь привилегиями с близкими.</p>
+                    <a href="#" style="color: #3bbcb0; font-weight: 600; text-decoration: none; font-size: 14px;">Пригласить →</a>
+                </div>
+
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>
